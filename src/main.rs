@@ -1,14 +1,17 @@
 fn main() {
     let mut name = "Yannick"; // using mut to make it mutable
+    println!("Hello, world! {name}");
 
-    let firstName = "Bebongnchu";
-    let lastName = "Yannick";
+    name = "Bebongnchu Yannick";
 
-    println!("Hello, world!");
+    let first_name = "Bebongnchu";
+    let last_name = "Yannick";
+
+    println!("Hello, world! {name}");
 
     println!("Hello, {name}!"); // macros are represented by the !
 
-    println!("Hello, {} {lastName}", firstName);
+    println!("Hello, {} {last_name}", first_name);
 
     let data = [1, 2, 3, 4];
 
